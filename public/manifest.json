@@ -1,0 +1,14 @@
+{
+  "short_name": "ARGOS",
+  "name": "ARGOS asistente personal",
+  "description": "Asistente personal por voz con interfaz holográfica.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#02060c",
+  "theme_color": "#02060c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
